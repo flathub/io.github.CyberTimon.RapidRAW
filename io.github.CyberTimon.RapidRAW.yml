@@ -58,6 +58,20 @@ modules:
         only-arches:
           - aarch64
 
+      - type: file
+        url: https://huggingface.co/CyberTimon/RapidRAW-Models/resolve/main/ffmpeg-v9.0.2-lean/ffmpeg-linux-x86_64.tar.xz?download=true
+        sha256: 267e0e55eac67ed2e130700e03bd68391364a3b2e735d7c19731b4b3c0464461
+        dest-filename: ffmpeg-linux-x86_64.tar.xz
+        only-arches:
+          - x86_64
+
+      - type: file
+        url: https://huggingface.co/CyberTimon/RapidRAW-Models/resolve/main/ffmpeg-v9.0.2-lean/ffmpeg-linux-aarch64.tar.xz?download=true
+        sha256: cc966e19104c6099d909522188de918c432cfd2e84907023672b2ec5eba5b071
+        dest-filename: ffmpeg-linux-aarch64.tar.xz
+        only-arches:
+          - aarch64
+
       - node-sources.json
       - cargo-sources.json
 
@@ -68,6 +82,7 @@ modules:
         npm_config_cache: /run/build/RapidRAW/flatpak-node/npm-cache
         npm_config_offline: 'true'
         CARGO_NET_OFFLINE: 'true'
+        RAPIDRAW_RUNTIME_DIR: /run/build/RapidRAW
 
     build-commands:
       - mkdir -p /run/build/RapidRAW/src-tauri/resources
