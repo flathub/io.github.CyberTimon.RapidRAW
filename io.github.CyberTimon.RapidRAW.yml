@@ -38,9 +38,23 @@ modules:
           - x86_64
 
       - type: file
+        url: https://huggingface.co/CyberTimon/RapidRAW-Models/resolve/main/onnxruntimes-v1.24.4/libonnxruntime-providers-webgpu-linux-x86_64.so?download=true
+        sha256: 5b711b9dcececc2d08ffb33d3847df4c7d24804c2d1ff93aa26d2d11891c9916
+        dest-filename: libonnxruntime_providers_webgpu.so
+        only-arches:
+          - x86_64
+
+      - type: file
         url: https://huggingface.co/CyberTimon/RapidRAW-Models/resolve/main/onnxruntimes-v1.24.4/libonnxruntime-1.25.1-linux-aarch64.so?download=true
         sha256: e34095ad2791f1f05ed17324ede7873b4fdb4c136b3ba3f1dd5093d2e76d4192
         dest-filename: libonnxruntime.so
+        only-arches:
+          - aarch64
+
+      - type: file
+        url: https://huggingface.co/CyberTimon/RapidRAW-Models/resolve/main/onnxruntimes-v1.24.4/libonnxruntime-providers-webgpu-linux-aarch64.so?download=true
+        sha256: f883094e682f385177cc1ff536005166d18dea8647daeb3d4ae0d030f0fce659
+        dest-filename: libonnxruntime_providers_webgpu.so
         only-arches:
           - aarch64
 
