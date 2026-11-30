@@ -72,6 +72,7 @@ modules:
     build-commands:
       - mkdir -p /run/build/RapidRAW/src-tauri/resources
       - cp -rf libonnxruntime.so /run/build/RapidRAW/src-tauri/resources
+      - cp -rf libonnxruntime_providers_webgpu.so /run/build/RapidRAW/src-tauri/resources
 
       - npm ci --offline
       - cargo --offline fetch --manifest-path src-tauri/Cargo.toml --verbose
