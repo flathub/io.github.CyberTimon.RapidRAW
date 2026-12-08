@@ -46,7 +46,7 @@ jobs:
           python3 -m pip install pipreqs
           pipreqs flatpak-builder-tools
           python3 -m pip install -r flatpak-builder-tools/requirements.txt
-          cd flatpak-builder-tools/node && pipx install .
+          python3 -m pip install ./flatpak-builder-tools/node # pipx 1.19.3 breaks on GH runners, pypa/pipx#2714
 
       - name: Generate node/cargo sources
         if: steps.is-updated.outputs.updated
