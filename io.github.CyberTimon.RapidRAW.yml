@@ -24,8 +24,8 @@ modules:
     sources:
       - type: git
         url: https://github.com/CyberTimon/RapidRAW.git
-        tag: v1.7.2
-        commit: 3f634d54883397a0d94cef21e592d5fc46e54a28
+        tag: v1.7.3
+        commit: b47d0f1746b083425a65eb2b234e0bdf65356bd5
         x-checker-data:
           type: git
           tag-pattern: ^v([\d.]+)$
