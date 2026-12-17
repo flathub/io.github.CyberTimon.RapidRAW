@@ -14,6 +14,9 @@ finish-args:
   - --device=dri
   - --share=ipc
   - --share=network
+  - --system-talk-name=org.freedesktop.ColorManager
+  - --filesystem=xdg-data/icc:ro
+  - --filesystem=/var/lib/colord/icc:ro
 
 build-options:
   append-path: /usr/lib/sdk/node24/bin:/usr/lib/sdk/rust-stable/bin
